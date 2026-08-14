@@ -1,6 +1,1 @@
-clone
-<<<<<<< HEAD
-=======
-dev2
-again
->>>>>>> origin/master
+develper
